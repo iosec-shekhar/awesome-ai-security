@@ -34,6 +34,7 @@
 | **[promptmap](https://github.com/utkusen/promptmap)** | Automatic prompt injection testing for ChatGPT plugins | `python3 promptmap.py --plugin-url https://plugin.example.com` |
 | **[LLMFuzzer](https://github.com/mnns/LLMFuzzer)** | Fuzzing framework for LLM APIs — jailbreaks and prompt injection | `python3 llmfuzzer.py --target openai --model gpt-4` |
 | **[Vigil](https://github.com/deadbits/vigil-llm)** | LLM prompt injection and jailbreak detection — defensive scanner | `python3 vigil.py --text "your prompt here"` |
+| **[PromptSentinel](https://github.com/uniqueopensource/PromptSentinel)** | Flags possible prompt injection in GitHub event text and risky event-text use in workflow YAML | `uses: uniqueopensource/PromptSentinel@main` |
 
 ---
 
